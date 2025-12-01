@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>solomon  Portfolio</title>
+
+    <style>
+        /* Google Font */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #0D0D0D;
+            color: #fff;
+        }
+
+        /* Header / Hero Section */
+        header {
+            height: 100vh;
+            background: linear-gradient(135deg, #111 0%, #1c1c1c 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin: 10px 0;
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            animation: fadeInUp 1.5s ease forwards;
+        }
+
+        .social-links a {
+            color: #4A78FF;
+            margin: 0 10px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #7b9cff;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            font-size: 2.4rem;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        h2::after {
+            content: "";
+            width: 60px;
+            height: 4px;
+            background: #4A78FF;
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+        }
+
+        /* About Section */
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        /* Skills Section */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            padding: 10px 18px;
+            border: 1px solid #333;
+            border-radius: 25px;
+            background: #111;
+            transition: 0.3s;
+            cursor: default;
+        }
+        .skill:hover {
+            border-color: #4A78FF;
+            transform: scale(1.05);
+        }
+
+        /* Project Cards */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: #111;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .project-card h3 {
+            margin: 0 0 10px;
+        }
+
+        .project-card a {
+            color: #4A78FF;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Contact */
+        .contact-box {
+            background: #111;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .contact-box a {
+            color: #4A78FF;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <header>
+        <h1>SOLOMON EWEKA</h1>
+        <p>Graphic designer (Web Developer, Designer, Creator…)</p>
+
+        <div class="social-links" style="margin-top: 15px;">
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="https://TikTok.com/2xsowl">TikTok</a>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section>
+        <h2>About Me</h2>
+        <p class="about-text">
+           onally and creatively.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section>
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Graphic Design</div>
+            <div class="skill">Video Editing</div>
+            <div class="skill">UI/UX</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+        <h2>Projects</h2>
+        <div class="projects">
+
+            <div class="project-card">
+                <h3>Project One</h3>
+                <p>A short description of the project. What is it about? What did you create?</p>
+                <a href="#" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Project Two</h3>
+                <p>Describe your work here. You can link to videos, websites, or images.</p>
+                <a href="#" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Project Three</h3>
+                <p>Another project example. Replace the title and description.</p>
+                <a href="#" target="_blank">View Project</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section>
+        <h2>Contact</h2>
+        <div class="contact-box">
+            <p>Want to work together or ask something?</p>
+            <a href="solomoneweka408@gmail.com">solomoneweka408@gmail.com</a>
+        </div>
+    </section>
+
+</body>
+</html>
